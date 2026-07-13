@@ -1,0 +1,188 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    overflow-x:hidden;
+
+}
+
+/* ========================== */
+
+#intro{
+
+    position:relative;
+
+    height:100vh;
+
+    min-height:100svh;
+
+    overflow:hidden;
+
+}
+
+/* ========================== */
+
+.bg{
+
+    position:absolute;
+
+    top:0;
+    right:0;
+    bottom:0;
+    left:0;
+
+    background-image:url("https://images.squarespace-cdn.com/content/6a3d65fa5acaa838c65f75ca/f05a1061-6e40-49de-9bc5-d5b647fe690e/background.jpg?content-type=image%2Fjpeg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    backface-visibility:hidden;
+
+    transform-origin:center center;
+
+    transform:scale(1.08);
+
+    filter:blur(10px);
+
+    will-change:transform, filter;
+
+}
+
+/* ========================== */
+
+.overlay{
+
+    position:absolute;
+
+    top:0;
+    right:0;
+    bottom:0;
+    left:0;
+
+
+    background:rgba(0,0,0,.22);
+
+}
+
+/* ========================== */
+
+.logo-wrapper{
+
+    position:absolute;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    z-index:5;
+
+}
+
+.logo{
+
+    width:clamp(140px, 18vw, 260px);
+
+    height:auto;
+
+    display:block;
+
+    object-fit:contain;
+
+    animation:float 4s ease-in-out infinite;
+
+    filter:drop-shadow(0 0 30px rgba(255,255,255,.35));
+}
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ========================== */
+
+.about{
+
+    position:absolute;
+
+    top:62%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    text-align:center;
+
+    color:white;
+
+    opacity:0;
+
+    z-index:10;
+
+    width:min(90%,700px);
+
+    padding:0 20px;
+
+}
+
+.about h1{
+
+    font-size:clamp(2.5rem,7vw,5rem);
+
+}
+
+.about p{
+
+    font-size:clamp(1rem,2vw,1.4rem);
+
+    max-width:650px;
+
+    margin:auto;
+
+}
+
+@media (max-width:768px){
+
+    .about{
+
+        top:60%;
+
+    }
+
+    .logo{
+
+        width:180px;
+
+    }
+
+}
